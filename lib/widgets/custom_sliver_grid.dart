@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:responsive_and_adaptive_dashboard/widgets/card_item.dart';
+import 'package:responsive_and_adaptive_practice/widgets/card_item.dart';
 
 class CustomSliverGrid extends StatelessWidget {
   const CustomSliverGrid({super.key});

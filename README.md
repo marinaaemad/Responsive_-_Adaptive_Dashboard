@@ -1,4 +1,4 @@
-# responsive_and_adaptive_dashboard
+# responsive_and_adaptive_practice
 
 A new Flutter project.
 

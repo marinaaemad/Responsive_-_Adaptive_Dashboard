@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:responsive_and_adaptive_dashboard/widgets/card_item.dart';
-import 'package:responsive_and_adaptive_dashboard/widgets/custom_item_list_container_test_2.dart';
+import 'package:responsive_and_adaptive_practice/widgets/card_item.dart';
+import 'package:responsive_and_adaptive_practice/widgets/custom_item_list_container_test_2.dart';
 
 class CustomDesktopItem extends StatelessWidget {
   const CustomDesktopItem({super.key});

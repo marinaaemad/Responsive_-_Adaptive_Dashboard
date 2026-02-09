@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:responsive_and_adaptive_dashboard/widgets/custom_desktop_item.dart';
-import 'package:responsive_and_adaptive_dashboard/widgets/custom_drawer.dart';
-import 'package:responsive_and_adaptive_dashboard/widgets/tablet_layout.dart';
+import 'package:responsive_and_adaptive_practice/widgets/custom_desktop_item.dart';
+import 'package:responsive_and_adaptive_practice/widgets/custom_drawer.dart';
+import 'package:responsive_and_adaptive_practice/widgets/tablet_layout.dart';
 
 class DesktopLayout extends StatelessWidget {
   const DesktopLayout({super.key});

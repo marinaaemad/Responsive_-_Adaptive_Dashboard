@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:responsive_and_adaptive_dashboard/widgets/custom_drawer_item.dart';
+import 'package:responsive_and_adaptive_practice/widgets/custom_drawer_item.dart';
 
 class CustomDrawer extends StatelessWidget {
   const CustomDrawer({super.key});

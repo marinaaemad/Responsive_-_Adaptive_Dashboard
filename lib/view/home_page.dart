@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:responsive_and_adaptive_dashboard/widgets/custom_drawer.dart';
-import 'package:responsive_and_adaptive_dashboard/widgets/home_view_body.dart';
+import 'package:responsive_and_adaptive_practice/widgets/custom_drawer.dart';
+import 'package:responsive_and_adaptive_practice/widgets/home_view_body.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
